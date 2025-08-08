@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตารางเรียน Infographic - ภาคเรียนที่ 1/2568</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #1a202c;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        .timeline-item {
+            border-left: 3px solid;
+            transition: all 0.3s ease;
+        }
+        .timeline-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-100">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-teal-400">ตารางเรียน ภาคเรียนที่ 1/2568 </h1>
+            <p class="text-lg text-gray-400 mt-2">วันที่ 11 สิงหาคม ถึง 30 พฤศจิกายน 2568</p>
+            <p class="text-lg text-gray-400 mt-2">สาขาวิชาระบบสารสนเทศเพื่อธุรกิจดิจิทัล (เทียบโอน ปวส) </p>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center">
+            <div class="bg-gray-800 p-6 rounded-xl shadow-lg border-l-4 border-amber-400">
+                <h2 class="text-5xl font-bold text-orange-500" id="total-credits">15</h2>
+                <p class="text-gray-400 mt-2">หน่วยกิตทั้งหมด</p>
+            </div>
+            <div class="bg-gray-800 p-6 rounded-xl shadow-lg border-l-4 border-cyan-400">
+                <h2 class="text-5xl font-bold text-orange-500" id="total-courses">10</h2>
+                <p class="text-gray-400 mt-2">รายวิชาทั้งหมด</p>
+            </div>
+            <div class="bg-gray-800 p-6 rounded-xl shadow-lg border-l-4 border-orange-500">
+                <h2 class="text-5xl font-bold text-orange-500">3</h2>
+                <p class="text-gray-400 mt-2">วันเรียนต่อสัปดาห์</p>
+            </div>
+        </section>
+
+        <main class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+            <div class="lg:col-span-2 bg-gray-800 p-6 rounded-xl shadow-lg">
+                <h3 class="font-bold text-xl mb-4 text-teal-400">ภาพรวมตารางเรียนรายสัปดาห์</h3>
+                <p class="text-gray-300 mb-6">แสดงรายละเอียดวิชาเรียนในแต่ละวัน จัดเรียงตามลำดับเวลาเพื่อการวางแผนที่ง่ายขึ้น</p>
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="text-2xl font-bold mb-4 text-orange-500">🗓️ วันพุธ</h4>
+                        <div class="space-y-4">
+                            <div class="timeline-item border-cyan-400 p-4 rounded-r-lg bg-gray-900">
+                                <p class="font-bold">09:00 - 12:00</p>
+                                <p>DB315 & DB415: การวิเคราะห์ข้อมูลทางธุรกิจ (ทฤษฎีและปฏิบัติ)</p>
+                                <p class="text-sm text-gray-400">ห้อง 145 | อ.ณัฐพงศ์ เหลืองนฤดม</p>
+                            </div>
+                            <div class="timeline-item border-cyan-400 p-4 rounded-r-lg bg-gray-900">
+                                <p class="font-bold">13:30 - 16:30</p>
+                                <p>DB321 & DB421: ปัญญาประดิษฐ์สำหรับธุรกิจ (ทฤษฎีและปฏิบัติ)</p>
+                                <p class="text-sm text-gray-400">ห้อง 592 | อ.ณัฐพงศ์ เหลืองนฤดม</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-bold mb-4 text-orange-500">🗓️ วันพฤหัสบดี</h4>
+                        <div class="space-y-4">
+                           <div class="timeline-item border-amber-400 p-4 rounded-r-lg bg-gray-900">
+                                <p class="font-bold">09:00 - 12:00</p>
+                                <p>DB320 & DB420: เทคโนโลยีบล็อกเชน (ทฤษฎีและปฏิบัติ)</p>
+                                <p class="text-sm text-gray-400">ห้อง 144 | ผศ.ดร.กุลบุตร โกเมนกุล</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-bold mb-4 text-orange-500">🗓️ วันศุกร์</h4>
+                        <div class="space-y-4">
+                           <div class="timeline-item border-red-500 p-4 rounded-r-lg bg-gray-900">
+                                <p class="font-bold">09:00 - 12:00</p>
+                                <p>DB324 & DB424: การเขียนโปรแกรมเชิงบูรณาการ (ทฤษฎีและปฏิบัติ)</p>
+                                <p class="text-sm text-gray-400">ห้อง 145 | อ.ณัฐพงศ์ เหลืองนฤดม</p>
+                            </div>
+                            <div class="timeline-item border-red-500 p-4 rounded-r-lg bg-gray-900">
+                                <p class="font-bold">13:30 - 16:30</p>
+                                <p>DB304 & DB404: การจัดการฐานข้อมูล (ทฤษฎีและปฏิบัติ)</p>
+                                <p class="text-sm text-gray-400">ห้อง 145 | อ.ณัฐพงศ์ เหลืองนฤดม</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                    <h3 class="font-bold text-xl mb-2 text-teal-400">ชั่วโมงเรียนในแต่ละวัน</h3>
+                    <p class="text-gray-300 mb-4 text-sm">เปรียบเทียบภาระการเรียนในแต่ละวันของสัปดาห์</p>
+                    <div class="chart-container h-[300px] max-h-[350px]">
+                        <canvas id="dailyHoursChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                    <h3 class="font-bold text-xl mb-2 text-teal-400">สัดส่วนหน่วยกิต</h3>
+                     <p class="text-gray-300 mb-4 text-sm">แสดงการกระจายตัวของหน่วยกิตระหว่างวิชาทฤษฎีและปฏิบัติ</p>
+                    <div class="chart-container h-[300px] max-h-[350px]">
+                        <canvas id="creditsDonutChart"></canvas>
+                    </div>
+                </div>
+                 <!-- <div class="bg-gray-800 p-6 rounded-xl shadow-lg">
+                    <h3 class="font-bold text-xl mb-2 text-teal-400">ผู้สอนประจำภาคเรียน</h3>
+                     <p class="text-gray-300 mb-4 text-sm">จำนวนรายวิชาที่สอนโดยอาจารย์แต่ละท่าน</p>
+                    <div class="chart-container h-[300px] max-h-[350px]">
+                        <canvas id="instructorChart"></canvas>
+                    </div>
+                </div> -->
+            </div>
+        </main>
+
+        <footer class="text-center mt-12 py-4">
+            <p class="text-gray-400">มหาวิทยาลัยธุรกิจบัณฑิตย์</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const scheduleData = [
+            { day: 'วันพุธ', start: 9, end: 12, credits: 3, type: 'ทฤษฎีและปฏิบัติ', instructor: 'อ.ณัฐพงศ์ เหลืองนฤดม' },
+            { day: 'วันพุธ', start: 13.5, end: 16.5, credits: 3, type: 'ทฤษฎีและปฏิบัติ', instructor: 'อ.ณัฐพงศ์ เหลืองนฤดม' },
+            { day: 'วันพฤหัสบดี', start: 9, end: 12, credits: 3, type: 'ทฤษฎีและปฏิบัติ', instructor: 'ผศ.ดร.กุลบุตร โกเมนกุล' },
+            { day: 'วันศุกร์', start: 9, end: 12, credits: 3, type: 'ทฤษฎีและปฏิบัติ', instructor: 'อ.ณัฐพงศ์ เหลืองนฤดม' },
+            { day: 'วันศุกร์', start: 13.5, end: 16.5, credits: 3, type: 'ทฤษฎีและปฏิบัติ', instructor: 'อ.ณัฐพงศ์ เหลืองนฤดม' },
+        ];
+        
+        const theoryCredits = 5;
+        const labCredits = 10;
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const wrapLabel = (label) => {
+            const maxLength = 16;
+            if (label.length <= maxLength) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            });
+            lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const dailyHours = scheduleData.reduce((acc, curr) => {
+            const duration = curr.end - curr.start;
+            acc[curr.day] = (acc[curr.day] || 0) + duration;
+            return acc;
+        }, {});
+
+        new Chart(document.getElementById('dailyHoursChart'), {
+            type: 'bar',
+            data: {
+                labels: Object.keys(dailyHours),
+                datasets: [{
+                    label: 'ชั่วโมงเรียน',
+                    data: Object.values(dailyHours),
+                    backgroundColor: ['#75DBCD', '#F2C641', '#F26B38'],
+                    borderColor: ['#00A6A6', '#F2A341', '#F26B38'],
+                    borderWidth: 2,
+                    borderRadius: 5,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'จำนวนชั่วโมง', color: '#cbd5e1' },
+                        ticks: { color: '#cbd5e1' },
+                        grid: { color: '#4a5568' }
+                    },
+                    x: {
+                        ticks: { color: '#cbd5e1' },
+                        grid: { color: '#4a5568' }
+                    }
+                }
+            }
+        });
+
+        new Chart(document.getElementById('creditsDonutChart'), {
+            type: 'doughnut',
+            data: {
+                labels: [`ทฤษฎี (${theoryCredits} หน่วยกิต)`, `ปฏิบัติ (${labCredits} หน่วยกิต)`],
+                datasets: [{
+                    data: [theoryCredits, labCredits],
+                    backgroundColor: ['#F2A341', '#00A6A6'],
+                    borderColor: '#1a202c',
+                    borderWidth: 4,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom', labels: { color: '#cbd5e1' } },
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                }
+            }
+        });
+        
+        const instructorCourses = {
+            'อ.ณัฐพงศ์ เหลืองนฤดม': 8,
+            'ผศ.ดร.กุลบุตร โกเมนกุล': 2
+        };
+
+        new Chart(document.getElementById('instructorChart'), {
+            type: 'bar',
+            data: {
+                labels: Object.keys(instructorCourses).map(wrapLabel),
+                datasets: [{
+                    label: 'จำนวนวิชา',
+                    data: Object.values(instructorCourses),
+                    backgroundColor: ['#F26B38', '#75DBCD'],
+                    borderColor: ['#F26B38', '#00A6A6'],
+                    borderWidth: 2,
+                    borderRadius: 5,
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: { callbacks: { title: tooltipTitleCallback } }
+                },
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        title: { display: true, text: 'จำนวนรายวิชา', color: '#cbd5e1' },
+                        ticks: { color: '#cbd5e1' },
+                        grid: { color: '#4a5568' }
+                    },
+                    y: {
+                        ticks: { color: '#cbd5e1' },
+                        grid: { color: '#4a5568' }
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
